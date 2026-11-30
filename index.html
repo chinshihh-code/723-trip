@@ -453,6 +453,9 @@ const ROOMS = [
     img:"https://www.naturalview.tw/Uploads/ClinicService/7d71fd57-3bc0-492a-8d26-0b5450e35e7a.jpg",
     link:"https://www.naturalview.tw/h/ServiceDetail?key=v88kb&cont=288248",
     feats:["一張 Queen 大床，限住 2 人（此房型不可加人）","附陽台，坐擁山景","乾濕分離衛浴、免治馬桶"] },
+  { id:"yard", name:"庭園露營車", icon:"🏕️", hidden:true, total:1, price:8000, orig:8800,
+    base:2, max:4, extraAdult:1000, extraKid:500,
+    feats:["最多 4 人","基本 2 人；加人：大人 +$1,000、11 歲以下 +$500"] },
   { id:"deluxe", name:"豪華四人房", icon:"👑", hidden:true, total:1, price:10000, orig:10800,
     base:4, max:5, extraAdult:1000, extraKid:500,
     img:"https://hocom.tw/Uploads/userfiles/images/31729_195361kg13efnym.jpeg",
@@ -677,7 +680,7 @@ async function load(){
       const j = await (await fetch(API_URL + "?t=" + Date.now())).json();
       bookings = j.bookings || [];
       // 手動修正：試算表尚未更新前，以這裡為準
-      const FIX = {13:"camper", 4:"quad"};
+      const FIX = {13:"yard", 4:"quad"};
       bookings.forEach(b => { if (FIX[b.seat]) b.room = FIX[b.seat]; });
       $("#updated").textContent = "更新時間：" + new Date().toLocaleString("zh-TW", {hour12:false});
     } catch(e){ $("#updated").textContent = "名單暫時無法載入，請重新整理。"; }
