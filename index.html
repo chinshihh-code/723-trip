@@ -478,7 +478,8 @@ const SEED = [
 /* ========= 工具 ========= */
 const $ = s => document.querySelector(s);
 const money = n => "$" + n.toLocaleString();
-const nameOf = seat => { const s = STUDENTS.find(x => x[0] == seat); return s ? `${s[0]}號 ${s[1]}家` : `${seat}號`; };
+const GUESTS = {722:"722 江浩宇家"};  // 非本班座號的報名
+const nameOf = seat => { if (GUESTS[seat]) return GUESTS[seat]; const s = STUDENTS.find(x => x[0] == seat); return s ? `${s[0]}號 ${s[1]}家` : `${seat}號`; };
 const roomOf = id => ROOMS.find(r => r.id === id);
 let bookings = [];
 let lastTotal = 0;
