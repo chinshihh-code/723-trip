@@ -654,7 +654,7 @@ $("#lf").addEventListener("submit", async e => {
 });
 
 // 個別協商房費（優先於自動計算）
-const PRICE_FIX = {33: 9200}; // 33號：雅緻四人房 8000 + 加床 1200
+const PRICE_FIX = {33: 9200, 13: 10300}; // 33號：雅緻四人房 8000 + 加床 1200；13號：庭園露營車 10000 + 帶狗清潔費 300
 function depCell(b){
   if (b.status === "候補" || b.status === "只參加午餐") return "—";
   const r = roomOf(b.room); if (!r) return "—";
