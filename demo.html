@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>805 寒假班遊｜星空草原 2 天 1 夜</title>
+<meta name="description" content="2027/1/30–1/31 苗栗卓蘭自然風情景觀渡假民宿，805 班寒假班遊選房報名">
+<style>
+:root{
+  --night:#1d2545; --night2:#2d3a6b; --grass:#4f8a3c; --grass-l:#e9f3e1;
+  --sun:#f29a38; --sun-d:#d9761a; --ink:#28303b; --muted:#6b7480;
+  --line:#e3e6ea; --bg:#fbfaf6; --card:#fff; --red:#d64545;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.7;font-size:16px}
+img{max-width:100%;display:block}
+a{color:var(--night2)}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px}
+section{padding:46px 0}
+h2{font-size:1.55rem;margin:0 0 6px;color:var(--night)}
+.sub{color:var(--muted);margin:0 0 22px}
+
+/* hero */
+.hero{background:linear-gradient(180deg,var(--night) 0%,var(--night2) 55%,#5c7a9a 80%,var(--grass) 100%);color:#fff;padding:54px 0 70px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(2px 2px at 12% 18%,#fff8 50%,transparent 51%),radial-gradient(1.5px 1.5px at 30% 9%,#fff9 50%,transparent 51%),radial-gradient(2px 2px at 52% 22%,#fff7 50%,transparent 51%),radial-gradient(1.5px 1.5px at 70% 12%,#fffa 50%,transparent 51%),radial-gradient(2px 2px at 86% 26%,#fff8 50%,transparent 51%),radial-gradient(1.5px 1.5px at 92% 6%,#fff9 50%,transparent 51%),radial-gradient(1.5px 1.5px at 6% 40%,#fff6 50%,transparent 51%),radial-gradient(1.5px 1.5px at 62% 38%,#fff6 50%,transparent 51%);pointer-events:none}
+.hero .tag{display:inline-block;background:#ffffff22;border:1px solid #ffffff44;border-radius:99px;padding:3px 14px;font-size:.9rem;margin-bottom:14px}
+.hero h1{font-size:clamp(1.9rem,6vw,3rem);line-height:1.25;margin:0 0 10px;letter-spacing:.02em}
+.hero .when{font-size:1.1rem;font-weight:600;margin:0 0 18px}
+.hero p.lead{max-width:620px;opacity:.95;margin:0 0 24px}
+.countdown{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:24px}
+.countdown .lbl{font-weight:700;color:#ffe2b8}
+.cd-box{background:#00000033;border-radius:10px;padding:6px 12px;text-align:center;min-width:60px}
+.cd-box b{display:block;font-size:1.5rem;line-height:1.2}
+.cd-box span{font-size:.75rem;opacity:.85}
+.btn{display:inline-block;background:var(--sun);color:#fff;text-decoration:none;font-weight:700;padding:13px 28px;border-radius:99px;border:none;font-size:1.05rem;cursor:pointer;box-shadow:0 4px 14px #0003;font-family:inherit}
+.btn:hover{background:var(--sun-d)}
+.btn:disabled{background:#aab;cursor:not-allowed}
+.btn.ghost{background:transparent;border:2px solid #fff;box-shadow:none;margin-left:8px}
+
+/* video */
+.video{position:relative;padding-top:56.25%;border-radius:14px;overflow:hidden;box-shadow:0 8px 24px #0002;margin-top:-40px;background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* highlights */
+.hl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.hl{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.hl .ic{font-size:1.9rem}
+.hl h3{margin:6px 0 4px;font-size:1.08rem;color:var(--night)}
+.hl p{margin:0;color:var(--muted);font-size:.95rem}
+.pending{display:inline-block;background:#fff3e0;color:var(--sun-d);font-size:.78rem;font-weight:700;border-radius:6px;padding:1px 8px;margin-left:4px}
+
+/* rooms */
+.rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.room{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.room .ph{aspect-ratio:16/10;background:linear-gradient(135deg,var(--night2),var(--grass));position:relative}
+.room .ph img{width:100%;height:100%;object-fit:cover}
+.room .ph .badge{position:absolute;top:10px;left:10px;background:#fff;color:var(--night);font-weight:800;border-radius:99px;padding:3px 12px;font-size:.9rem;box-shadow:0 2px 8px #0003}
+.room .ph .badge.low{background:var(--red);color:#fff}
+.room .ph .badge.full{background:#555;color:#fff}
+.room .bd{padding:16px 18px 18px;flex:1;display:flex;flex-direction:column}
+.room h3{margin:0;font-size:1.2rem;color:var(--night)}
+.price{margin:4px 0 10px}
+.price b{font-size:1.45rem;color:var(--sun-d)}
+.price s{color:var(--muted);margin-left:6px;font-size:.9rem}
+.room ul{margin:0 0 12px;padding-left:1.1em;font-size:.93rem;color:#444}
+.room ul li{margin:2px 0}
+.room .more{font-size:.85rem;margin-top:auto}
+.room.is-full{opacity:.75}
+.credit{font-size:.8rem;color:var(--muted);margin-top:10px}
+
+/* rules + form */
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.rules{background:var(--grass-l);border:none}
+.rules ol{margin:0;padding-left:1.3em}
+.rules li{margin:4px 0}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.form-grid .full{grid-column:1/-1}
+label{display:block;font-weight:700;font-size:.93rem;margin-bottom:4px}
+label small{font-weight:400;color:var(--muted)}
+input,select,textarea{width:100%;padding:11px 12px;border:1.5px solid #cfd4da;border-radius:10px;font-size:1rem;font-family:inherit;background:#fff}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--night2)}
+.room-pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.room-pick label{font-weight:400;border:1.5px solid #cfd4da;border-radius:12px;padding:10px 12px;cursor:pointer;display:flex;gap:8px;align-items:flex-start;margin:0}
+.room-pick input{width:auto;margin-top:5px}
+.room-pick label.on{border-color:var(--sun);background:#fff8ef}
+.room-pick label.dis{opacity:.5;cursor:not-allowed}
+.room-pick .rp-name{font-weight:700}
+.room-pick .rp-left{font-size:.85rem;color:var(--muted)}
+.est{background:#f4f6fb;border-radius:10px;padding:10px 14px;font-size:.95rem}
+.msg{margin-top:14px;padding:12px 14px;border-radius:10px;display:none}
+.msg.ok{display:block;background:var(--grass-l);color:#2c5a20}
+.msg.warn{display:block;background:#fff3e0;color:#8a4b0e}
+.msg.err{display:block;background:#fde8e8;color:#a12a2a}
+.closed{background:#eee;color:#555;padding:14px;border-radius:10px;text-align:center;font-weight:700}
+
+/* list */
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:.92rem}
+.stat b{font-size:1.15rem;color:var(--night)}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;font-size:.94rem}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left}
+th{background:var(--night);color:#fff;font-weight:600}
+tr.wait td{color:#8a4b0e;background:#fffaf2}
+.st{font-size:.8rem;border-radius:6px;padding:1px 8px;font-weight:700;white-space:nowrap}
+.st.ok{background:var(--grass-l);color:#2c5a20}
+.st.pre{background:#e8ecf8;color:var(--night2)}
+.st.wait{background:#fff0d9;color:var(--sun-d)}
+
+/* schedule */
+.days{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.day h3{margin:0 0 10px;color:var(--night)}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--grass-l)}
+.tl li{position:relative;padding:4px 0 10px 18px}
+.tl li::before{content:"";position:absolute;left:-7.5px;top:11px;width:12px;height:12px;border-radius:50%;background:var(--grass)}
+.tl .t{font-weight:700;color:var(--grass);font-size:.88rem;display:block}
+
+/* faq */
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer;color:var(--night)}
+details p{margin:8px 0 0;color:#444}
+
+footer{background:var(--night);color:#ccd;padding:26px 0;font-size:.88rem;text-align:center}
+footer a{color:#ffe2b8}
+.sticky-cta{position:fixed;bottom:14px;right:14px;z-index:10;display:none}
+@media(max-width:640px){
+  .form-grid,.days{grid-template-columns:1fr}
+  .btn.ghost{margin:10px 0 0}
+  .sticky-cta{display:block}
+}
+
+
+/* plan（行程討論） */
+.plan-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 18px}
+.plan-bar .sp{flex:1}
+.plan-bar input{font:inherit;padding:8px 12px;border:1px solid var(--line);border-radius:10px;width:150px}
+.pbtn{font:inherit;font-weight:700;border:none;border-radius:10px;padding:8px 14px;cursor:pointer;background:var(--night2);color:#fff}
+.pbtn.alt{background:#fff;color:var(--night2);border:1px solid var(--night2)}
+.pbtn.save{background:var(--sun)}
+.pbtn.del{background:#fff;color:var(--red);border:1px solid #f0c4c4;padding:4px 9px;font-size:.85rem}
+.pbtn.mv{background:#fff;color:var(--muted);border:1px solid var(--line);padding:4px 7px;font-size:.85rem}
+.pbtn:disabled{opacity:.5;cursor:not-allowed}
+.pday{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:18px}
+.pday-h{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+.pday-h h3{margin:0;color:var(--night);font-size:1.15rem}
+.pday-h input{font:inherit;font-weight:700;font-size:1.05rem;padding:6px 10px;border:1px solid var(--line);border-radius:8px;flex:1;min-width:0}
+.ptable th{background:var(--grass);white-space:nowrap}
+.ptable td{vertical-align:top}
+.ptable td.tm{font-weight:700;color:var(--grass);white-space:nowrap}
+.ptable textarea,.ptable input{width:100%;font:inherit;font-size:.92rem;padding:6px 8px;border:1px solid var(--line);border-radius:8px;resize:vertical}
+.ptable .ops{white-space:nowrap;width:1%}
+.pempty{color:var(--muted);text-align:center;padding:14px}
+.pmsg{padding:8px 12px;border-radius:10px;font-weight:600;margin:0 0 14px;display:none}
+.pmsg.ok{display:block;background:var(--grass-l);color:#2c5a20}
+.pmsg.err{display:block;background:#fdeaea;color:var(--red)}
+.pmsg.warn{display:block;background:#fff3e0;color:var(--sun-d)}
+@media(max-width:640px){
+  .ptable thead{display:none}
+  .ptable tr{display:block;border-bottom:1px solid var(--line);padding:6px 0}
+  .ptable td{display:block;border:none;padding:3px 8px}
+  .ptable td[data-l]::before{content:attr(data-l)"：";color:var(--muted);font-size:.8rem}
+  .ptable.editing td[data-l]::before{display:block}
+  .ptable .ops{width:auto}
+  .ptable:not(.editing) td:empty{display:none}
+}
+
+/* 已報名名單：房號＋手機卡片 */
+.ltable .rno{width:80px;font:inherit;padding:5px 8px;border:2px solid var(--sun);border-radius:8px}
+.rno-v{display:inline-block;background:var(--night2);color:#fff;font-weight:800;border-radius:8px;padding:1px 10px}
+.rno-e{color:#bbb}
+@media(max-width:640px){
+  .ltable thead{display:none}
+  .ltable,.ltable tbody{display:block;background:transparent}
+  .ltable tr{display:grid;grid-template-columns:1fr 1fr;gap:2px 10px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:10px}
+  .ltable tr.wait{background:#fffaf2}
+  .ltable td{border:none;padding:2px 0;font-size:.9rem}
+  .ltable td[data-l]::before{content:attr(data-l)"　";color:var(--muted);font-size:.78rem}
+  .ltable td.c-no{display:none}
+  .ltable td.c-fam{grid-column:1/2;font-weight:800;font-size:1.05rem;color:var(--night)}
+  .ltable td.c-room{grid-column:2/3;text-align:right}
+  .ltable td.c-type{grid-column:1/3;border-bottom:1px dashed var(--line);padding-bottom:6px;margin-bottom:4px}
+  .ltable td[colspan]{grid-column:1/3}
+}
+
+/* tabs */
+.tabs{position:sticky;top:0;z-index:30;display:flex;background:var(--night);box-shadow:0 2px 10px #0003}
+.tabs button{flex:1;border:none;background:transparent;color:#dfe3f0;font:inherit;font-weight:700;font-size:1rem;padding:13px 6px;cursor:pointer;border-bottom:3px solid transparent}
+.tabs button.on{color:#fff;border-bottom-color:var(--sun);background:#ffffff14}
+@media(max-width:640px){.tabs button{font-size:.8rem;padding:12px 2px;white-space:nowrap}}
+</style>
+</head>
+<body>
+<div style="position:sticky;top:0;z-index:999;background:#c0392b;color:#fff;text-align:center;font-weight:700;padding:8px 10px;font-size:.92rem">
+  👀 展示版｜名單為範例資料，按鈕可以試按，但不會真的送出</div>
+<nav class="tabs" id="tabs">
+  <button type="button" data-t="intro">🌄 活動介紹</button>
+  <button type="button" data-t="signup">📝 選房報名</button>
+  <button type="button" data-t="list">📋 已報名名單</button>
+  <button type="button" data-t="plan">🗓️ 行程討論</button>
+</nav>
+
+<!-- ===== 主視覺 ===== -->
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">🌄 805 班 寒假班遊</span>
+    <h1>星空草原 2 天 1 夜</h1>
+    <p class="when">📅 2027/1/30（六）– 1/31（日）　📍 苗栗卓蘭・自然風情景觀渡假民宿</p>
+    <p class="lead">國二的寒假，是升國三前最後一個能放心玩的長假。<br>
+      這一次，讓孩子們在 3,000 坪的山景草原上瘋一整天，<br>大人們也好好喘口氣、聊聊天。</p>
+    <div class="countdown" id="countdown">
+      <span class="lbl">⏰ 報名倒數</span>
+      <div class="cd-box"><b id="cd-d">-</b><span>天</span></div>
+      <div class="cd-box"><b id="cd-h">-</b><span>時</span></div>
+      <div class="cd-box"><b id="cd-m">-</b><span>分</span></div>
+      <span style="opacity:.9">房間有限，先搶先贏</span>
+    </div>
+    <p style="margin:0 0 18px;font-weight:700;color:#ffe2b8">⚡ 時間緊迫，請大家先決定房型！房費 30% 訂金請於 11/27（五）前預付給班遊窗口。</p>
+    <a class="btn" href="#signup">立即選房報名</a>
+    <a class="btn ghost" href="#rooms">先看房型</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="video">
+    <iframe src="https://www.youtube-nocookie.com/embed/bTK8f3SbA44" title="自然風情景觀渡假民宿介紹影片" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </div>
+</div>
+
+<!-- ===== 亮點 ===== -->
+<section>
+  <div class="wrap">
+    <h2>為什麼一定要來？</h2>
+    <p class="sub">全班一起出遊的機會不多，這次把好玩的都排進來了</p>
+    <div class="hl-grid">
+      <div class="hl"><div class="ic">🌿</div><h3>3,000 坪山景大草原</h3><p>推開門就是一大片綠地，孩子跑跳、大人散步聊天，手機可以先收起來。</p></div>
+      <div class="hl"><div class="ic">🐷</div><h3>烤乳豬之夜<span class="pending">行程確認中</span></h3><p>全班圍著烤乳豬，是班遊才有的豪邁場面！是否安排、時間與費用確認中。</p></div>
+      <div class="hl"><div class="ic">🍕</div><h3>披薩 DIY<span class="pending">時間確認中</span></h3><p>自己桿皮、自己鋪料，同學間比誰的最好看（也最好吃）。</p></div>
+      <div class="hl"><div class="ic">✨</div><h3>星空露營車</h3><p>不用搭帳篷的露營，躺在車裡就能看月亮和星空——孩子最想住的一款。</p></div>
+      <div class="hl"><div class="ic">🎬</div><h3>偶像劇取景地</h3><p>《我可能不會愛你》曾在這裡取景，草原上的白色造景超好拍。</p></div>
+      <div class="hl"><div class="ic">🐟</div><h3>鯉魚潭活魚午餐</h3><p>1/31（日）退房後到鯉魚潭吃活魚，報名時請一起填參加人數。</p></div>
+      <div class="hl"><div class="ic">🚗</div><h3>自駕好方便</h3><p>園區有停車場；回程可順遊勝興車站、龍騰斷橋、天空之城、大湖酒莊。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 房型 ===== -->
+<section id="rooms" style="background:#f1f4ee">
+  <div class="wrap">
+    <h2>房型介紹</h2>
+    <p class="sub">班遊專屬價：每間房現折 $800｜全部房型皆為一泊一食（含隔天早餐）｜剩餘間數即時更新</p>
+    <div class="rooms" id="room-cards"></div>
+    <p class="credit">房型照片與資料來源：<a href="https://www.naturalview.tw/h/index?key=v88kb" target="_blank" rel="noopener">自然風情景觀渡假民宿官網</a>。每間皆為乾濕分離衛浴、免治馬桶、獨立冷暖空調。入住 15:30／退房 11:00。</p>
+  </div>
+</section>
+
+<!-- ===== 報名規則 + 表單 ===== -->
+<section id="signup">
+  <div class="wrap">
+    <h2>選房報名</h2>
+    <p class="sub">送出後可以到 <a href="#list">📋 已報名名單</a> 分頁確認</p>
+
+    <div class="panel rules" style="margin-bottom:18px">
+      <b>📋 報名須知</b>
+      <ol>
+        <li><b>報名開放中</b>，依送出時間排序，<b>先搶先贏</b>。<b>時間緊迫，請大家先決定房型。</b></li>
+        <li>每戶限報 1 間房；房型額滿後仍可登記<b>候補</b>，有人取消時依序遞補，由窗口通知。</li>
+        <li>送出後如需修改或取消，請直接聯絡窗口。</li>
+        <li><b>訂金：房費的 30%，請於 11/27（五）前預付給班遊窗口</b>（班遊窗口會先向民宿代付訂金）；尾款細節後續再討論。</li>
+        <li>💳 匯款資訊：（展示版不顯示）</li>
+        <li>聯絡窗口：<b>班遊窗口</b></li>
+      </ol>
+    </div>
+
+    <div class="panel" id="form-panel">
+      <form id="f" novalidate>
+        <div class="form-grid">
+          <div>
+            <label for="seat">學生座號／名字</label>
+            <select id="seat" required><option value="">請選擇</option></select>
+          </div>
+          <div>
+            <label for="parent">聯絡家長 <small>（例：小明媽媽）</small></label>
+            <input id="parent" required maxlength="30" placeholder="怎麼稱呼您">
+          </div>
+          <div class="full">
+            <label>選擇房型</label>
+            <div class="room-pick" id="room-pick"></div>
+          </div>
+          <div>
+            <label for="adults">大人人數 <small>（12 歲以上，含班上同學）</small></label>
+            <select id="adults"></select>
+          </div>
+          <div>
+            <label for="kids">小孩人數 <small>（11 歲以下）</small></label>
+            <select id="kids"></select>
+          </div>
+          <div class="full">
+            <label for="lunch">🐟 1/31（日）中午 鯉魚潭活魚午餐 參加人數 <small>（不參加請選 0；餐廳與費用後續公告）</small></label>
+            <select id="lunch" required><option value="">請選擇</option><option value="0">0 人</option><option value="1">1 人</option><option value="2">2 人</option><option value="3">3 人</option><option value="4">4 人</option><option value="5">5 人</option><option value="6">6 人</option><option value="7">7 人</option><option value="8">8 人</option><option value="9">9 人</option><option value="10">10 人</option></select>
+          </div>
+          <div class="full est" id="est">👉 選擇房型後，這裡會顯示房費和 30% 訂金金額</div>
+          <div class="full">
+            <label for="note">備註 <small>（選填，例：想跟某某家住隔壁、飲食需求）</small></label>
+            <textarea id="note" rows="2" maxlength="200"></textarea>
+          </div>
+          <div class="full">
+            <button class="btn" type="submit" id="submit">送出報名</button>
+          </div>
+        </div>
+      </form>
+      <div class="msg" id="msg"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 已報名名單 ===== -->
+<section id="list" style="background:#f1f4ee">
+  <div class="wrap">
+    <h2>已報名名單</h2>
+    <p class="sub" id="updated">載入中…</p>
+    <div class="stats" id="stats"></div>
+    <div class="plan-bar" id="room-bar"></div>
+    <div class="pmsg" id="room-msg"></div>
+    <div style="overflow-x:auto">
+      <table class="ltable">
+        <thead><tr><th>#</th><th>家庭</th><th>房號</th><th>房型</th><th>人數</th><th>1/31午餐</th><th>狀態</th><th>已收金額</th><th>匯款</th></tr></thead>
+        <tbody id="tbody"><tr><td colspan="9">載入中…</td></tr></tbody>
+      </table>
+    </div>
+
+    <div class="panel" id="lunch-panel" style="margin-top:22px">
+      <h3 style="margin:0 0 4px;color:var(--night)">🐟 登記／修改 1/31（日）活魚午餐人數</h3>
+      <p class="sub" style="margin:0 0 14px">已訂房的家庭（包含已預定的家庭）可以在這裡登記或修改午餐人數。</p>
+      <form id="lf" novalidate>
+        <div class="form-grid">
+          <div>
+            <label for="lseat">學生座號／名字</label>
+            <select id="lseat"><option value="">請選擇</option></select>
+          </div>
+          <div>
+            <label for="lcount">午餐人數 <small>（不參加請選 0）</small></label>
+            <select id="lcount"><option value="">請選擇</option><option value="0">0 人</option><option value="1">1 人</option><option value="2">2 人</option><option value="3">3 人</option><option value="4">4 人</option><option value="5">5 人</option><option value="6">6 人</option><option value="7">7 人</option><option value="8">8 人</option><option value="9">9 人</option><option value="10">10 人</option></select>
+          </div>
+          <div class="full"><button class="btn" type="submit" id="lsubmit">送出午餐人數</button></div>
+        </div>
+      </form>
+      <div class="msg" id="lmsg"></div>
+    </div>
+
+    <div class="panel" id="pay-panel" style="margin-top:22px">
+      <h3 style="margin:0 0 4px;color:var(--night)">💳 回報匯款</h3>
+      <p class="sub" style="margin:0 0 14px">匯完訂金後請在這裡回報，方便班遊窗口對帳。帳號後五碼只會存在試算表，不會顯示在網頁上。</p>
+      <form id="pf" novalidate>
+        <div class="form-grid">
+          <div>
+            <label for="pseat">學生座號／名字</label>
+            <select id="pseat"><option value="">請選擇</option></select>
+          </div>
+          <div>
+            <label for="plast5">匯款帳號後五碼</label>
+            <input id="plast5" inputmode="numeric" maxlength="5" placeholder="例：12345">
+          </div>
+          <div class="full est" id="pest">👉 選擇座號後，這裡會顯示您家的 30% 訂金金額</div>
+          <div class="full">
+            <label style="display:flex;gap:8px;align-items:center;font-weight:700;cursor:pointer"><input type="checkbox" id="ppaid" style="width:auto"> 我已匯款訂金</label>
+          </div>
+          <div class="full"><button class="btn" type="submit" id="psubmit">送出匯款回報</button></div>
+        </div>
+      </form>
+      <div class="msg" id="pmsg"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 行程討論 ===== -->
+<section id="plan">
+  <div class="wrap">
+    <h2>🗓️ 行程討論</h2>
+    <p class="sub">策劃家長在這裡排行程，存檔後所有人看到的都是同一份。<span id="plan-updated"></span></p>
+    <div class="plan-bar" id="plan-bar"></div>
+    <div class="pmsg" id="plan-msg"></div>
+    <div id="plan-days"></div>
+  </div>
+</section>
+
+<!-- ===== 行程 ===== -->
+<section id="schedule">
+  <div class="wrap">
+    <h2>行程草案</h2>
+    <p class="sub">各家自行開車前往，活動時間確認後會更新在這裡</p>
+    <div class="days">
+      <div class="day">
+        <h3>Day 1　1/30（六）</h3>
+        <ul class="tl">
+          <li><span class="t">上午～中午</span>台北出發，自行開車前往苗栗卓蘭</li>
+          <li><span class="t">15:30 起</span>辦理入住，草原自由活動</li>
+          <li><span class="t">時間確認中</span>🍕 披薩 DIY</li>
+          <li><span class="t">行程確認中</span>🐷 烤乳豬晚餐</li>
+          <li><span class="t">晚上</span>✨ 星空夜聊（22:00 後請降低音量）</li>
+        </ul>
+      </div>
+      <div class="day">
+        <h3>Day 2　1/31（日）</h3>
+        <ul class="tl">
+          <li><span class="t">早上</span>民宿早餐、草原晨間散步</li>
+          <li><span class="t">11:00 前</span>退房</li>
+          <li><span class="t">中午</span>🐟 鯉魚潭活魚午餐（餐廳與費用後續公告）</li>
+          <li><span class="t">午餐後</span>自由順遊：勝興車站、龍騰斷橋、天空之城、鯉魚潭水庫、大湖酒莊…</li>
+          <li><span class="t">下午</span>賦歸</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <h2>常見問題</h2>
+    <details><summary>Q 房費包含什麼？</summary><p>一晚住宿＋隔天早餐（一泊一食）。烤乳豬、披薩 DIY 的費用另計，確定後公告。</p></details>
+    <details><summary>Q 怎麼繳費？</summary><p>房費的 30% 為訂金，請於 11/27（五）前預付給班遊窗口（報名表會自動算出您的訂金金額），匯款資訊請見上方「報名須知」。尾款與午餐、活動費用後續再討論。</p></details>
+    <details><summary>Q 怎麼去？</summary><p>各家自行開車前往：苗栗縣卓蘭鎮西坪里西坪 134-7 號（<a href="https://www.google.com/maps/search/?api=1&query=%E8%87%AA%E7%84%B6%E9%A2%A8%E6%83%85%E6%99%AF%E8%A7%80%E6%B8%A1%E5%81%87%E6%B0%91%E5%AE%BF" target="_blank" rel="noopener">Google 地圖</a>）。需要共乘的家庭可以在 LINE 群組揪團。</p></details>
+    <details><summary>Q 露營車可以住幾個人？</summary><p>基本 2 人，最多 4 人（Queen 大床＋雙人沙發床）。加人費用：大人（12 歲以上，含國二同學）每人 +$1,000，11 歲以下每人 +$500。官網提醒四位大人會比較擠。</p></details>
+    <details><summary>Q 四人房可以加人嗎？</summary><p>雅緻四人房可加一床住 5 人：大人 +$1,000、11 歲以下 +$500。加床數量有限，依民宿安排為準。</p></details>
+    <details><summary>Q 額滿了怎麼辦？</summary><p>仍可送出報名，系統會自動列為「候補」，依登記時間排序。有人取消時由窗口通知遞補。</p></details>
+    <details><summary>Q 可以帶寵物嗎？</summary><p>這次預訂的房型都不可攜帶寵物，房內與陽台全面禁菸。</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">805 班寒假班遊｜聯絡窗口：班遊窗口｜民宿官網：<a href="https://www.naturalview.tw/h/index?key=v88kb" target="_blank" rel="noopener">自然風情景觀渡假民宿</a></div>
+</footer>
+<a class="btn sticky-cta" href="#signup">選房報名</a>
+
+<script>
+/* 展示版：攔截所有後台請求，回傳範例資料；什麼都不會真的存起來 */
+(function(){
+  const BK = [{"seat": 5, "room": "camper", "adults": 2, "kids": 1, "lunch": 3, "status": "已預定", "paid": "y"}, {"seat": 13, "room": "yard", "adults": 4, "kids": 0, "lunch": 4, "status": "已預定", "paid": "y"}, {"seat": 3, "room": "quad", "adults": 4, "kids": 0, "lunch": 4, "status": "已預定", "paid": "y"}, {"seat": 24, "room": "quad", "adults": 4, "kids": 0, "lunch": 4, "status": "已預定", "paid": "y"}, {"seat": 34, "room": "deluxe", "adults": 5, "kids": 0, "lunch": 5, "status": "已預定", "paid": "y"}, {"seat": 21, "room": "camper", "adults": 3, "kids": 1, "lunch": 4, "status": "已報名", "paid": "y"}, {"seat": 7, "room": "quad", "adults": 3, "kids": 0, "lunch": 3, "status": "已報名", "paid": "y"}, {"seat": 2, "room": "double", "adults": 2, "kids": 0, "lunch": 2, "status": "已報名", "paid": "y"}, {"seat": 4, "room": "quad", "adults": 3, "kids": 1, "lunch": 4, "status": "已報名", "paid": "y"}, {"seat": 33, "room": "quad", "adults": 4, "kids": 2, "lunch": 6, "status": "已報名", "paid": "y"}, {"seat": 30, "room": "camper", "adults": 3, "kids": 0, "lunch": 0, "status": "已報名", "paid": "y"}, {"seat": 8, "room": "quad", "adults": 3, "kids": 1, "lunch": 4, "status": "已報名", "paid": "y"}, {"seat": 1, "room": "quad", "adults": 4, "kids": 0, "lunch": 4, "status": "已報名", "paid": "y"}, {"seat": 23, "room": "camper", "adults": 4, "kids": 0, "lunch": 0, "status": "已報名", "paid": "y"}, {"seat": 722, "room": "camper", "adults": 3, "kids": 0, "lunch": 3, "status": "已報名", "paid": "y"}];
+  const PLAN = { days: [{"date": "1/30（六）Day 1", "items": [{"time": "10:00", "title": "苗栗大湖採草莓", "place": "苗栗大湖草莓園", "content": "各家自行開車前往"}, {"time": "12:00", "title": "苗栗大湖午餐", "place": "餐廳待定", "content": ""}, {"time": "14:00", "title": "自然風情景觀渡假民宿", "place": "369苗栗縣卓蘭鎮西坪里134-7號", "content": ""}, {"time": "14:30", "title": "🍕 披薩 DIY", "place": "自然風情景觀渡假民宿", "content": "統計人數:"}, {"time": "16:00-18:00", "title": "大草皮活動", "place": "自然風情景觀渡假民宿", "content": ""}, {"time": "18:30-20:30", "title": "🐷 烤乳豬晚餐", "place": "自然風情景觀渡假民宿", "content": ""}, {"time": "22:00~", "title": "✨ 星空夜聊", "place": "自然風情景觀渡假民宿", "content": "22:00 後請降低音量"}]}, {"date": "1/31（日）Day 2", "items": [{"time": "8:00~9:00", "title": "民宿早餐、晨間散步", "place": "自然風情景觀渡假民宿", "content": ""}, {"time": "11:00", "title": "退房", "place": "自然風情景觀渡假民宿", "content": ""}, {"time": "11:30", "title": "🐟 鯉魚潭活魚午餐", "place": "", "content": "餐廳與費用後續公告"}, {"time": "13:00", "title": "自由順遊(勝興車站、龍騰斷橋、天空之城)", "place": "", "content": "各家自由安排"}, {"time": "下午", "title": "返家", "place": "", "content": ""}]}], version: "1", updated: "（展示版）", rooms: {"5":"A1","13":"庭園","3":"B2"} };
+  const realFetch = window.fetch.bind(window);
+  const reply = o => Promise.resolve(new Response(JSON.stringify(o), { headers: { "Content-Type": "application/json" } }));
+  window.fetch = function(url, opt){
+    const u = String(url);
+    if (!u.startsWith("https://script.google.com/demo-")) return realFetch(url, opt);
+    const itin = u.includes("demo-itin");
+    let b = null; try { b = opt && opt.body ? JSON.parse(opt.body) : null; } catch(e){}
+    if (!b) return reply(itin ? PLAN : { bookings: BK });
+    if (b.action === "check") return reply({ ok: true });
+    if (b.action === "save") { PLAN.days = b.days; PLAN.version = String(+PLAN.version + 1); return reply(Object.assign({ ok: true }, PLAN)); }
+    if (b.action === "saveRooms") { Object.keys(b.rooms||{}).forEach(k => { if (b.rooms[k]) PLAN.rooms[k] = b.rooms[k]; else delete PLAN.rooms[k]; }); return reply({ ok: true, rooms: PLAN.rooms }); }
+    if (b.action === "pay") { const x = BK.find(z => String(z.seat) === String(b.seat)); if (x) x.paid = "y"; return reply({ ok: true }); }
+    if (b.action === "lunch") { const x = BK.find(z => String(z.seat) === String(b.seat)); if (x) x.lunch = b.lunch; return reply({ ok: true }); }
+    BK.push({ seat: b.seat, room: b.room, adults: b.adults, kids: b.kids, lunch: b.lunch, status: "已報名", paid: "" });
+    return reply({ ok: true, status: "已報名" });
+  };
+})();
+</script>
+<script>
+/* ========= 設定 ========= */
+// 部署 Google Apps Script 後，把網址貼在這裡
+const API_URL = "https://script.google.com/demo-signup";
+const DEADLINE = new Date(Date.now() + 3*864e5);
+
+const ROOMS = [
+  { id:"camper", name:"雙人星空露營車", icon:"🚐", total:12, price:8000, orig:8800,
+    base:2, max:4, extraAdult:1000, extraKid:500,
+    img:"https://hocom.tw/Uploads/userfiles/images/31729_cmw2q34tqfcsan9.jpeg",
+    link:"https://www.naturalview.tw/h/ServiceDetail?key=v88kb&cont=288247",
+    feats:["Queen 大床＋雙人沙發床，最多 4 人","基本 2 人；加人：大人 +$1,000、11 歲以下 +$500","車內可看月亮與星空","車外聯誼空間可烤肉、煮火鍋（食材自備）"] },
+  { id:"quad", name:"雅緻四人房", icon:"🏡", total:7, price:8000, orig:8800,
+    base:4, max:5, extraAdult:1000, extraKid:500,
+    img:"https://hocom.tw/Uploads/userfiles/images/31729_39ufb03buiay1pt.jpeg",
+    link:"https://www.naturalview.tw/h/ServiceDetail?key=v88kb&cont=288245",
+    feats:["兩張 Queen 大床，可住 4 人","可加一床住 5 人：大人 +$1,000、11 歲以下 +$500（加床數量有限）","乾濕分離衛浴、免治馬桶"] },
+  { id:"double", name:"景觀雙人房", icon:"🌄", total:2, price:6000, orig:6800,
+    base:2, max:2,
+    img:"https://www.naturalview.tw/Uploads/ClinicService/7d71fd57-3bc0-492a-8d26-0b5450e35e7a.jpg",
+    link:"https://www.naturalview.tw/h/ServiceDetail?key=v88kb&cont=288248",
+    feats:["一張 Queen 大床，限住 2 人（此房型不可加人）","附陽台，坐擁山景","乾濕分離衛浴、免治馬桶"] },
+  { id:"yard", name:"庭園露營車", icon:"🏕️", hidden:true, total:1, price:8000, orig:8800,
+    base:2, max:4, extraAdult:1000, extraKid:500,
+    feats:["最多 4 人","基本 2 人；加人：大人 +$1,000、11 歲以下 +$500"] },
+  { id:"deluxe", name:"豪華四人房", icon:"👑", hidden:true, total:1, price:10000, orig:10800,
+    base:4, max:5, extraAdult:1000, extraKid:500,
+    img:"https://hocom.tw/Uploads/userfiles/images/31729_195361kg13efnym.jpeg",
+    link:"https://www.naturalview.tw/h/ServiceDetail?key=v88kb&cont=338883",
+    feats:["兩張 Queen 大床，可住 4 人","豪華景觀房，附陽台"] },
+  { id:"lunch", name:"只參加午餐（不入住）", icon:"🐟", lunchOnly:true, total:999, price:0, orig:0, base:0, max:0, feats:[] },
+];
+
+const STUDENTS = [[1, "○○"], [2, "○○"], [3, "○○"], [4, "○○"], [5, "○○"], [6, "○○"], [7, "○○"], [8, "○○"], [9, "○○"], [10, "○○"], [11, "○○"], [12, "○○"], [13, "○○"], [14, "○○"], [15, "○○"], [16, "○○"], [17, "○○"], [18, "○○"], [19, "○○"], [20, "○○"], [21, "○○"], [22, "○○"], [23, "○○"], [24, "○○"], [25, "○○"], [26, "○○"], [27, "○○"], [28, "○○"], [29, "○○"], [30, "○○"], [31, "○○"], [32, "○○"], [33, "○○"], [34, "○○"], [35, "○○"]];
+
+// 未接後台時的預設名單（已預定的 5 戶）
+const SEED = [
+  {seat:5, room:"camper", status:"已預定"},
+  {seat:13, room:"camper", status:"已預定"},
+  {seat:3, room:"quad", status:"已預定"},
+  {seat:24, room:"quad", status:"已預定"},
+  {seat:34, room:"deluxe", status:"已預定"},
+];
+
+/* ========= 工具 ========= */
+const $ = s => document.querySelector(s);
+const money = n => "$" + n.toLocaleString();
+const GUESTS = {722:"722 ○○家"};  // 非本班座號的報名
+const nameOf = seat => { if (GUESTS[seat]) return GUESTS[seat]; const s = STUDENTS.find(x => x[0] == seat); return s ? `${s[0]}號 ${s[1]}家` : `${seat}號`; };
+const roomOf = id => ROOMS.find(r => r.id === id);
+let bookings = [];
+let lastTotal = 0;
+
+function counts(){
+  const c = {}; ROOMS.forEach(r => c[r.id] = 0);
+  bookings.forEach(b => { if (b.status !== "候補" && c[b.room] !== undefined) c[b.room]++; });
+  return c;
+}
+const left = (r, c) => Math.max(0, r.total - c[r.id]);
+
+/* ========= 倒數 ========= */
+function tick(){
+  const ms = DEADLINE - new Date();
+  if (ms <= 0){ $("#countdown").innerHTML = '<span class="lbl">報名已截止，感謝大家！</span>'; return; }
+  $("#cd-d").textContent = Math.floor(ms/864e5);
+  $("#cd-h").textContent = Math.floor(ms/36e5)%24;
+  $("#cd-m").textContent = Math.floor(ms/6e4)%60;
+}
+tick(); setInterval(tick, 30000);
+
+/* ========= 房型卡片 ========= */
+function renderRooms(){
+  const c = counts();
+  $("#room-cards").innerHTML = ROOMS.filter(r => !r.hidden && !r.lunchOnly).map(r => {
+    const n = left(r, c);
+    const badge = n === 0 ? '<span class="badge full">已額滿・可候補</span>'
+               : `<span class="badge ${n<=2?'low':''}">剩 ${n} 間</span>`;
+    return `<div class="room ${n===0?'is-full':''}">
+      <div class="ph"><img src="${r.img}" alt="${r.name}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">${badge}</div>
+      <div class="bd">
+        <h3>${r.icon} ${r.name}</h3>
+        <div class="price"><b>${money(r.price)}</b> /間<s>${money(r.orig)}</s></div>
+        <ul>${r.feats.map(f=>`<li>${f}</li>`).join("")}</ul>
+        <a class="more" href="${r.link}" target="_blank" rel="noopener">看官網房型照片 →</a>
+      </div></div>`;
+  }).join("");
+
+  // 表單房型選項
+  const cur = (document.querySelector('input[name=room]:checked')||{}).value;
+  $("#room-pick").innerHTML = ROOMS.filter(r => !r.hidden).map(r => {
+    const n = left(r, c);
+    return `<label class="${cur===r.id?'on':''}"><input type="radio" name="room" value="${r.id}" ${cur===r.id?'checked':''}>
+      <span><span class="rp-name">${r.icon} ${r.name}</span><br>
+      <span class="rp-left">${r.lunchOnly?'不入住・不需房費訂金':money(r.price)+'｜'+(n>0?`剩 ${n} 間`:'已額滿，送出將列候補')+(r.max<=r.base?'｜不可加人':'')}</span></span></label>`;
+  }).join("");
+  document.querySelectorAll('input[name=room]').forEach(el => el.addEventListener("change", onRoom));
+}
+
+/* ========= 表單 ========= */
+function fillSeat(){
+  const taken = new Set(bookings.filter(b => b.status !== "只參加午餐").map(b => +b.seat));
+  $("#seat").innerHTML = '<option value="">請選擇</option>' + STUDENTS.map(([n, s]) =>
+    `<option value="${n}" ${taken.has(n)?'disabled':''}>${n}號 ${s}${taken.has(n)?'（已報名）':''}</option>`).join("");
+}
+function opts(sel, from, to, val){
+  sel.innerHTML = ""; for (let i=from;i<=to;i++) sel.innerHTML += `<option ${i==val?'selected':''}>${i}</option>`;
+}
+function onRoom(){
+  document.querySelectorAll(".room-pick label").forEach(l => l.classList.toggle("on", l.querySelector("input").checked));
+  const r = roomOf(this.value);
+  if (r.lunchOnly){ opts($("#adults"), 0, 0, 0); opts($("#kids"), 0, 0, 0); est(); return; }
+  opts($("#adults"), 1, r.max, Math.min(r.base, 2));
+  opts($("#kids"), 0, r.max - Math.min(r.base, 2), 0);
+  est();
+}
+function est(){
+  const id = (document.querySelector('input[name=room]:checked')||{}).value;
+  if (!id){ $("#est").textContent = "👉 選擇房型後，這裡會顯示房費和 30% 訂金金額"; return; }
+  const r = roomOf(id), a = +$("#adults").value, k = +$("#kids").value, p = a + k;
+  if (r.lunchOnly){ lastTotal = 0; $("#est").innerHTML = "🐟 不入住，只參加 1/31（日）中午活魚午餐，不需付房費訂金。請在下方選擇午餐人數。"; return; }
+  // 調整小孩上限
+  const kmax = r.max - a, kSel = $("#kids");
+  if (kSel.options.length - 1 !== kmax){ opts(kSel, 0, kmax, Math.min(k, kmax)); }
+  const kk = +kSel.value;
+  const exA = Math.max(0, a - r.base), exK = Math.max(0, kk - Math.max(0, r.base - a));
+  let total = r.price + exA * (r.extraAdult||0) + exK * (r.extraKid||0), parts = [];
+  if (exA) parts.push(`加大人 ${exA} 位 × $1,000`);
+  if (exK) parts.push(`加小孩 ${exK} 位 × $500`);
+  const note = parts.length ? `（含${parts.join("、")}）` : "";
+  lastTotal = total;
+  $("#est").innerHTML = `💰 房費估算：<b>${money(total)}</b> ${note}　共 ${a + +kSel.value} 人<br>📌 訂金 30%：<b>${money(Math.round(total*0.3))}</b>（請於 11/27（五）前預付給班遊窗口）`;
+}
+$("#adults").addEventListener("change", est);
+$("#kids").addEventListener("change", est);
+
+function showMsg(type, html){ const m=$("#msg"); m.className = "msg " + type; m.innerHTML = html; m.scrollIntoView({behavior:"smooth",block:"center"}); }
+
+$("#f").addEventListener("submit", async e => {
+  e.preventDefault();
+  const room = (document.querySelector('input[name=room]:checked')||{}).value;
+  const seat = $("#seat").value, parent = $("#parent").value.trim();
+  if (!seat || !parent || !room || $("#lunch").value === "") return showMsg("err", "請填寫座號、聯絡家長、房型和午餐人數。");
+  if (room === "lunch" && !(+$("#lunch").value > 0)) return showMsg("err", "只參加午餐請選擇至少 1 人。");
+  if (new Date() > DEADLINE) return showMsg("err", "報名已截止，請直接聯絡窗口。");
+  if (!API_URL) return showMsg("warn", "報名系統設定中，即將開放，請稍候再試。");
+  const payload = { seat, parent, room, adults: $("#adults").value, kids: $("#kids").value, lunch: $("#lunch").value, note: $("#note").value.trim() };
+  const sentTotal = lastTotal;
+  const btn = $("#submit"); btn.disabled = true; btn.textContent = "送出中…";
+  try {
+    const res = await fetch(API_URL, { method:"POST", body: JSON.stringify(payload) }); // text/plain 避免 CORS 預檢
+    const j = await res.json();
+    if (!j.ok) showMsg("err", "❌ " + j.error);
+    else if (j.status === "候補") showMsg("warn", `⏳ 已登記<b>候補</b>（${roomOf(room).name} 候補第 ${j.waitNo} 位）。有人取消時窗口會通知您。`);
+    else if (room === "lunch") showMsg("ok", `🎉 已報名！${nameOf(seat)}：1/31（日）中午活魚午餐 ${payload.lunch} 人（不入住）。`);
+    else showMsg("ok", `🎉 報名成功！${nameOf(seat)}：${roomOf(room).name}。<br>請於 <b>11/27（五）前</b>預付房費 30% 訂金 <b>${money(Math.round(sentTotal*0.3))}</b> 給班遊窗口。`);
+    if (j.ok){ $("#f").reset(); }
+    await load();
+  } catch(err){ showMsg("err", "網路錯誤，請稍後再試，或聯絡窗口。"); }
+  btn.disabled = false; btn.textContent = "送出報名";
+});
+
+/* ========= 名單 ========= */
+function renderList(){
+  const c = counts(), wait = bookings.filter(b=>b.status==="候補").length;
+  const fams = bookings.filter(b=>b.status!=="候補" && b.status!=="只參加午餐").length;
+  $("#stats").innerHTML = `<div class="stat">已報名 <b>${fams}</b> 戶</div>` + `<div class="stat">🐟 1/31午餐 <b>${bookings.reduce((t,b)=>t+(+b.lunch||0),0)}</b> 人</div>` +
+    ROOMS.filter(r => !r.hidden && !r.lunchOnly).map(r => `<div class="stat">${r.icon} ${r.name} <b>${c[r.id]}/${r.total}</b></div>`).join("") +
+    (wait ? `<div class="stat">候補 <b>${wait}</b> 戶</div>` : "");
+  const wn = {};
+  $("#tbody").innerHTML = bookings.map((b,i) => {
+    const r = roomOf(b.room); const ppl = b.adults ? `${b.adults}大${b.kids||0}小` : "—";
+    let st = b.status === "已預定" ? '<span class="st pre">已預定</span>' : b.status === "候補" ? (wn[b.room]=(wn[b.room]||0)+1, `<span class="st wait">候補 ${wn[b.room]}</span>`) : b.status === "只參加午餐" ? '<span class="st pre">只參加午餐</span>' : '<span class="st ok">已報名</span>';
+    const k = String(b.seat), no = roomNos[k] || "";
+    const roomCell = roomEdit ? `<input class="rno" data-room="${k}" value="${String(roomDraft[k]||"").replace(/"/g,"&quot;")}" placeholder="房號">` : (no ? `<span class="rno-v">${no.replace(/[<>&]/g,"")}</span>` : '<span class="rno-e">—</span>');
+    return `<tr class="${b.status==='候補'?'wait':''}"><td class="c-no">${i+1}</td><td class="c-fam">${nameOf(b.seat)}</td><td class="c-room" data-l="房號">${roomCell}</td><td class="c-type" data-l="房型">${r?r.icon+' '+r.name:b.room}</td><td data-l="人數">${ppl}</td><td data-l="1/31午餐">${b.lunch===""||b.lunch==null?"—":b.lunch+" 人"}</td><td class="c-st" data-l="狀態">${st}</td><td data-l="已收金額">${recvCell(b)}</td><td data-l="匯款">${(b.status==="候補"||b.status==="只參加午餐")?"—":(b.paid?'<span class="st ok">✅ 已匯款</span>':'<span class="st wait">未匯款</span>')}</td></tr>`;
+  }).join("") || '<tr><td colspan="9">尚無報名</td></tr>';
+  roomBar();
+}
+
+function fillPaySeat(){
+  const cur = $("#pseat").value;
+  const list = bookings.filter(b => b.status !== "候補" && b.status !== "只參加午餐");
+  $("#pseat").innerHTML = '<option value="">請選擇</option>' + list.map(b =>
+    `<option value="${b.seat}" ${String(b.seat)===cur?'selected':''}>${nameOf(b.seat)}${b.paid?'（已回報）':''}</option>`).join("");
+}
+$("#pf").addEventListener("submit", async e => {
+  e.preventDefault();
+  const m = $("#pmsg"), show = (t,h) => { m.className = "msg " + t; m.innerHTML = h; };
+  const seat = $("#pseat").value, last5 = $("#plast5").value.trim();
+  if (!seat) return show("err", "請選擇學生座號。");
+  if (!/^\d{5}$/.test(last5)) return show("err", "請輸入 5 位數字的帳號後五碼。");
+  if (!$("#ppaid").checked) return show("err", "請勾選「我已匯款訂金」。");
+  if (!API_URL) return show("warn", "系統設定中，請稍後再試。");
+  const btn = $("#psubmit"); btn.disabled = true; btn.textContent = "送出中…";
+  try {
+    const j = await (await fetch(API_URL, { method:"POST", body: JSON.stringify({ action:"pay", seat, last5 }) })).json();
+    if (j.ok) { show("ok", `✅ 已收到 ${nameOf(seat)} 的匯款回報，謝謝！`); $("#pf").reset(); await load(); }
+    else show("err", "❌ " + j.error);
+  } catch(err) { show("err", "網路錯誤，請稍後再試，或聯絡窗口。"); }
+  btn.disabled = false; btn.textContent = "送出匯款回報";
+});
+
+function fillLunchSeat(){
+  const cur = $("#lseat").value;
+  const list = bookings.filter(b => b.status !== "候補");
+  $("#lseat").innerHTML = '<option value="">請選擇</option>' + list.map(b =>
+    `<option value="${b.seat}" ${String(b.seat)===cur?'selected':''}>${nameOf(b.seat)}（目前 ${b.lunch===""||b.lunch==null?"未登記":b.lunch+" 人"}）</option>`).join("");
+}
+$("#lf").addEventListener("submit", async e => {
+  e.preventDefault();
+  const m = $("#lmsg"), show = (t,h) => { m.className = "msg " + t; m.innerHTML = h; };
+  const seat = $("#lseat").value, lunch = $("#lcount").value;
+  if (!seat || lunch === "") return show("err", "請選擇學生座號和午餐人數。");
+  const btn = $("#lsubmit"); btn.disabled = true; btn.textContent = "送出中…";
+  try {
+    const j = await (await fetch(API_URL, { method:"POST", body: JSON.stringify({ action:"lunch", seat, lunch }) })).json();
+    if (j.ok) { show("ok", `✅ 已登記 ${nameOf(seat)}：1/31 活魚午餐 ${lunch} 人。`); $("#lf").reset(); await load(); }
+    else show("err", "❌ " + j.error);
+  } catch(err) { show("err", "網路錯誤，請稍後再試，或聯絡窗口。"); }
+  btn.disabled = false; btn.textContent = "送出午餐人數";
+});
+
+// 個別協商房費（優先於自動計算）
+const PRICE_FIX = {33: 9200, 13: 10300}; // 33號：雅緻四人房 8000 + 加床 1200；13號：庭園露營車 10000 + 帶狗清潔費 300
+function depCell(b){
+  if (b.status === "候補" || b.status === "只參加午餐") return "—";
+  const r = roomOf(b.room); if (!r) return "—";
+  const a = +b.adults || 0, k = +b.kids || 0;
+  const exA = Math.max(0, a - r.base), exK = Math.max(0, k - Math.max(0, r.base - a));
+  const total = PRICE_FIX[b.seat] || (r.price + exA * (r.extraAdult||0) + exK * (r.extraKid||0));
+  return money(Math.round(total*0.3)) + ((a || k) ? "" : " 起");
+}
+// 實際收到的金額（與 30% 不同者列在這裡）
+const PAID_AMT = {13: 2400, 34: 3000, 722: 3000};
+function recvCell(b){
+  if (b.status === "候補" || b.status === "只參加午餐" || !b.paid) return "—";
+  if (PAID_AMT[b.seat]) return money(PAID_AMT[b.seat]);
+  return depCell(b).replace(" 起", "");
+}
+function showDeposit(){
+  const b = bookings.find(x => String(x.seat) === $("#pseat").value);
+  if (!b){ $("#pest").textContent = "👉 選擇座號後，這裡會顯示您家的 30% 訂金金額"; return; }
+  const r = roomOf(b.room); if (!r) return;
+  const a = +b.adults || 0, k = +b.kids || 0;
+  const exA = Math.max(0, a - r.base), exK = Math.max(0, k - Math.max(0, r.base - a));
+  const total = PRICE_FIX[b.seat] || (r.price + exA * (r.extraAdult||0) + exK * (r.extraKid||0));
+  const note = (a || k) ? `（${a}大${k}小）` : "（未含加人費用，如有加人請洽窗口）";
+  $("#pest").innerHTML = `${r.icon} ${r.name} 房費 <b>${money(total)}</b>${note}<br>📌 訂金 30%：<b>${money(Math.round(total*0.3))}</b>，請於 11/27（五）前匯給班遊窗口`;
+}
+$("#pseat").addEventListener("change", showDeposit);
+
+async function load(){
+  if (API_URL){
+    try {
+      const j = await (await fetch(API_URL + "?t=" + Date.now())).json();
+      bookings = j.bookings || [];
+      // 手動修正：試算表尚未更新前，以這裡為準
+      const FIX = {13:"yard", 4:"quad"};
+      bookings.forEach(b => { if (FIX[b.seat]) b.room = FIX[b.seat]; });
+      $("#updated").textContent = "更新時間：" + new Date().toLocaleString("zh-TW", {hour12:false});
+    } catch(e){ $("#updated").textContent = "名單暫時無法載入，請重新整理。"; }
+  } else {
+    bookings = SEED.slice();
+    $("#updated").textContent = "報名系統即將開放（目前顯示已預定家庭）";
+  }
+  renderRooms(); fillSeat(); renderList(); fillPaySeat(); fillLunchSeat(); loadRoomNos();
+  if (new Date() > DEADLINE) $("#form-panel").innerHTML = '<div class="closed">報名已於 11/26 截止。如需候補或異動，請聯絡班遊窗口。</div>';
+}
+load();
+setInterval(load, 60000);
+
+/* ========= 行程／房號後台（獨立 Apps Script） ========= */
+const ITIN_API = "https://script.google.com/demo-itin";
+window.EDIT_PW = "";
+let roomNos = {}, roomEdit = false, roomDraft = {};
+async function itinPost(body){ const r = await fetch(ITIN_API, { method:"POST", body: JSON.stringify(body) }); return r.json(); }
+
+function roomBar(){
+  const b = $("#room-bar"); if (!b) return;
+  if (!roomEdit){
+    b.innerHTML = window.EDIT_PW ? '<span class="sp"></span><button class="pbtn" id="room-go">🔑 填寫房號</button>'
+      : '<span class="sp"></span><input type="password" id="room-pw" placeholder="編輯密碼" autocomplete="off"><button class="pbtn" id="room-go">🔑 填寫房號</button>';
+    $("#room-go").onclick = roomLogin;
+    const i = $("#room-pw"); if (i) i.onkeydown = e => { if (e.key === "Enter") roomLogin(); };
+  } else {
+    b.innerHTML = '<span style="font-weight:700;color:var(--night2)">在「房號」欄輸入後按儲存</span><span class="sp"></span><button class="pbtn alt" id="room-cancel">取消</button><button class="pbtn save" id="room-save">💾 儲存房號</button>';
+    $("#room-cancel").onclick = () => { roomEdit = false; roomMsg("", ""); renderList(); };
+    $("#room-save").onclick = roomSave;
+  }
+}
+function roomMsg(t, x){ const m = $("#room-msg"); m.className = "pmsg" + (t ? " " + t : ""); m.textContent = x || ""; }
+async function roomLogin(){
+  if (!window.EDIT_PW){
+    const v = ($("#room-pw").value || "").trim(); if (!v) return roomMsg("warn", "請輸入編輯密碼");
+    try { const j = await itinPost({action:"check", pw:v}); if (!j.ok) return roomMsg("err", "密碼不正確"); window.EDIT_PW = v; }
+    catch(e){ return roomMsg("err", "連線失敗，請稍後再試"); }
+  }
+  roomEdit = true; roomDraft = Object.assign({}, roomNos); roomMsg("", ""); renderList();
+}
+async function roomSave(){
+  const btn = $("#room-save"); btn.disabled = true; btn.textContent = "儲存中…";
+  const send = {};
+  bookings.forEach(b => { const k = String(b.seat); if ((roomDraft[k]||"") !== (roomNos[k]||"")) send[k] = roomDraft[k] || ""; });
+  try { const j = await itinPost({action:"saveRooms", pw:window.EDIT_PW, rooms:send});
+    if (!j.ok){ roomMsg("err", j.error || "儲存失敗"); btn.disabled = false; btn.textContent = "💾 儲存房號"; return; }
+    roomNos = j.rooms || {}; roomEdit = false; roomMsg("ok", "✅ 房號已儲存"); renderList();
+  } catch(e){ roomMsg("err", "連線失敗，請再按一次儲存"); btn.disabled = false; btn.textContent = "💾 儲存房號"; }
+}
+async function loadRoomNos(){
+  try { const j = await (await fetch(ITIN_API + "?t=" + Date.now())).json(); if (!roomEdit){ roomNos = j.rooms || {}; renderList(); } } catch(e){}
+}
+document.addEventListener("input", e => { if (e.target.matches && e.target.matches("input[data-room]")) roomDraft[e.target.dataset.room] = e.target.value; });
+
+/* ========= 行程討論 ========= */
+(function(){
+  const SEED_PLAN = [
+    { date:"1/30（六）Day 1", items:[
+      {time:"上午～中午", title:"台北出發", place:"台北 → 苗栗卓蘭", content:"各家自行開車前往"},
+      {time:"15:30", title:"辦理入住", place:"自然風情景觀渡假民宿", content:"入住後草原自由活動"},
+      {time:"時間確認中", title:"🍕 披薩 DIY", place:"民宿", content:""},
+      {time:"時間確認中", title:"🐷 烤乳豬晚餐", place:"民宿", content:"費用確認中"},
+      {time:"晚上", title:"✨ 星空夜聊", place:"草原／露營車區", content:"22:00 後請降低音量"} ]},
+    { date:"1/31（日）Day 2", items:[
+      {time:"早上", title:"民宿早餐、晨間散步", place:"民宿", content:""},
+      {time:"11:00 前", title:"退房", place:"民宿", content:""},
+      {time:"中午", title:"🐟 鯉魚潭活魚午餐", place:"鯉魚潭", content:"餐廳與費用後續公告"},
+      {time:"午餐後", title:"自由順遊", place:"勝興車站、龍騰斷橋、天空之城、大湖酒莊…", content:"各家自由安排"},
+      {time:"下午", title:"返家", place:"", content:""} ]}
+  ];
+  const $p = s => document.querySelector(s);
+  const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  let days = [], version = "0", editing = false, dirty = false, pw = "";
+
+  function msg(type, text){ const m = $p("#plan-msg"); m.className = "pmsg" + (type ? " " + type : ""); m.textContent = text || ""; }
+  function clone(o){ return JSON.parse(JSON.stringify(o)); }
+
+  function bar(){
+    const b = $p("#plan-bar");
+    if (!ITIN_API){ b.innerHTML = '<span class="st wait">後台尚未連線，目前顯示草案（無法存檔）</span>'; return; }
+    if (!editing && window.EDIT_PW) pw = window.EDIT_PW;
+    if (!editing && pw){
+      b.innerHTML = '<span class="sp"></span><button class="pbtn" id="plan-login">✏️ 編輯行程</button>';
+      $p("#plan-login").onclick = () => { editing = true; dirty = false; render(); msg("ok", "已進入編輯模式，改完記得按「💾 儲存」"); };
+    } else if (!editing){
+      b.innerHTML = '<span class="sp"></span><input type="password" id="plan-pw" placeholder="編輯密碼" autocomplete="off"><button class="pbtn" id="plan-login">✏️ 編輯行程</button>';
+      $p("#plan-login").onclick = login;
+      $p("#plan-pw").onkeydown = e => { if (e.key === "Enter") login(); };
+    } else {
+      b.innerHTML = '<button class="pbtn alt" id="plan-addday">＋ 新增日期</button><span class="sp"></span>'
+        + '<button class="pbtn alt" id="plan-cancel">取消</button><button class="pbtn save" id="plan-save">💾 儲存</button>';
+      $p("#plan-addday").onclick = () => { days.push({date:"", items:[{time:"",title:"",place:"",content:""}]}); dirty = true; render(); };
+      $p("#plan-cancel").onclick = () => { if (dirty && !confirm("尚未儲存的修改會消失，確定取消？")) return; editing = false; dirty = false; load(); };
+      $p("#plan-save").onclick = save;
+    }
+  }
+
+  function render(){
+    bar();
+    const box = $p("#plan-days");
+    if (!days.length){ box.innerHTML = '<div class="pday pempty">目前沒有行程' + (editing ? '，請按「＋ 新增日期」' : '') + '</div>'; return; }
+    box.innerHTML = days.map((d, di) => {
+      const head = editing
+        ? `<div class="pday-h"><input data-d="${di}" data-k="date" value="${esc(d.date)}" placeholder="日期，例如 1/30（六）Day 1">
+             <button class="pbtn mv" data-act="dup" data-d="${di}" title="上移">↑</button><button class="pbtn mv" data-act="ddown" data-d="${di}" title="下移">↓</button>
+             <button class="pbtn del" data-act="delday" data-d="${di}">刪除此日</button></div>`
+        : `<div class="pday-h"><h3>📅 ${esc(d.date) || "（未填日期）"}</h3></div>`;
+      const rows = d.items.map((it, ii) => editing
+        ? `<tr>
+            <td data-l="時間"><input data-d="${di}" data-i="${ii}" data-k="time" value="${esc(it.time)}" placeholder="15:30"></td>
+            <td data-l="行程"><input data-d="${di}" data-i="${ii}" data-k="title" value="${esc(it.title)}"></td>
+            <td data-l="地點"><input data-d="${di}" data-i="${ii}" data-k="place" value="${esc(it.place)}"></td>
+            <td data-l="內容"><textarea rows="1" data-d="${di}" data-i="${ii}" data-k="content">${esc(it.content)}</textarea></td>
+            <td class="ops"><button class="pbtn mv" data-act="up" data-d="${di}" data-i="${ii}">↑</button><button class="pbtn mv" data-act="down" data-d="${di}" data-i="${ii}">↓</button>
+              <button class="pbtn del" data-act="del" data-d="${di}" data-i="${ii}">刪除</button></td></tr>`
+        : `<tr><td class="tm" data-l="時間">${esc(it.time)}</td><td data-l="行程"><b>${esc(it.title)}</b></td><td data-l="地點">${esc(it.place)}</td><td data-l="內容">${esc(it.content).replace(/\n/g,"<br>")}</td></tr>`
+      ).join("") || `<tr><td colspan="${editing?5:4}" class="pempty">這天還沒有行程</td></tr>`;
+      return `<div class="pday">${head}
+        <table class="ptable${editing?" editing":""}"><thead><tr><th style="width:14%">時間</th><th style="width:22%">行程</th><th style="width:22%">地點</th><th>內容</th>${editing?"<th></th>":""}</tr></thead>
+        <tbody>${rows}</tbody></table>
+        ${editing?`<div style="margin-top:10px"><button class="pbtn alt" data-act="add" data-d="${di}">＋ 新增一列</button></div>`:""}</div>`;
+    }).join("");
+  }
+
+  $p("#plan-days").addEventListener("input", e => {
+    const t = e.target, d = t.dataset.d, i = t.dataset.i, k = t.dataset.k;
+    if (d == null || !k) return;
+    if (i == null) days[d][k] = t.value; else days[d].items[i][k] = t.value;
+    dirty = true;
+  });
+  $p("#plan-days").addEventListener("click", e => {
+    const t = e.target.closest("[data-act]"); if (!t) return;
+    const a = t.dataset.act, d = +t.dataset.d, i = +t.dataset.i, its = days[d].items;
+    const swap = (arr, x, y) => { if (y < 0 || y >= arr.length) return; [arr[x], arr[y]] = [arr[y], arr[x]]; };
+    if (a === "add") its.push({time:"",title:"",place:"",content:""});
+    else if (a === "del") its.splice(i, 1);
+    else if (a === "up") swap(its, i, i-1);
+    else if (a === "down") swap(its, i, i+1);
+    else if (a === "dup") swap(days, d, d-1);
+    else if (a === "ddown") swap(days, d, d+1);
+    else if (a === "delday"){ if (!confirm(`確定刪除「${days[d].date || "這一天"}」和底下所有行程？`)) return; days.splice(d, 1); }
+    dirty = true; render();
+  });
+
+  async function post(body){
+    const r = await fetch(ITIN_API, { method:"POST", body: JSON.stringify(body) }); // text/plain 避免 CORS 預檢
+    return r.json();
+  }
+  async function login(){
+    const v = $p("#plan-pw").value.trim(); if (!v) return msg("warn", "請輸入編輯密碼");
+    msg("", "");
+    try { const j = await post({action:"check", pw:v});
+      if (!j.ok) return msg("err", "密碼不正確");
+      pw = v; window.EDIT_PW = v; editing = true; dirty = false; render(); msg("ok", "已進入編輯模式，改完記得按「💾 儲存」");
+    } catch(e){ msg("err", "連線失敗，請稍後再試"); }
+  }
+  async function save(){
+    const clean = days.map(d => ({ date:(d.date||"").trim(), items:d.items.filter(it => it.time||it.title||it.place||it.content) }));
+    if (clean.some(d => !d.date)) return msg("err", "有日期還沒填，請填上日期或刪除那一天");
+    const btn = $p("#plan-save"); btn.disabled = true; btn.textContent = "儲存中…";
+    try { const j = await post({action:"save", pw, version, days:clean});
+      if (j.ok){ apply(j); editing = false; dirty = false; render(); msg("ok", "✅ 已儲存，大家重新整理就會看到"); }
+      else if (j.conflict){ apply(j.data); dirty = false; render(); msg("warn", j.error); }
+      else { msg("err", j.error || "儲存失敗"); btn.disabled = false; btn.textContent = "💾 儲存"; }
+    } catch(e){ msg("err", "連線失敗，請再按一次儲存"); btn.disabled = false; btn.textContent = "💾 儲存"; }
+  }
+  function apply(j){
+    days = (j && j.days) ? j.days : clone(SEED_PLAN);
+    days.forEach(d => d.items = d.items || []);
+    version = (j && j.version) || "0";
+    $p("#plan-updated").textContent = (j && j.updated) ? `（最後更新：${j.updated}）` : "";
+  }
+  async function load(){
+    if (!ITIN_API){ apply(null); render(); return; }
+    try { apply(await (await fetch(ITIN_API + "?t=" + Date.now())).json()); }
+    catch(e){ apply(null); msg("err", "行程暫時無法載入，目前顯示草案"); }
+    render();
+  }
+  window.addEventListener("beforeunload", e => { if (editing && dirty){ e.preventDefault(); e.returnValue = ""; } });
+  load();
+})();
+
+/* ========= 分頁 ========= */
+(function(){
+  const byId = id => document.getElementById(id);
+  const hero = document.querySelector('header.hero');
+  const vid = document.querySelector('.video') && document.querySelector('.video').parentElement;
+  const hl = document.querySelector('.hl-grid') && document.querySelector('.hl-grid').closest('section');
+  const sw = byId('signup').querySelector('.wrap');
+  ['lunch-panel','pay-panel'].forEach(id => { const el = byId(id); if (el) sw.appendChild(el); });
+  const groups = { intro:[hero, vid, hl, byId('rooms'), byId('schedule'), byId('faq')], signup:[byId('signup')], list:[byId('list')], plan:[byId('plan')] };
+  const map = { signup:'signup', list:'list', plan:'plan', 'lunch-panel':'signup', 'pay-panel':'signup' };
+  function show(t, h){
+    Object.entries(groups).forEach(([k, els]) => els.forEach(el => { if (el) el.style.display = (k === t) ? '' : 'none'; }));
+    document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.t === t));
+    const cta = document.querySelector('.sticky-cta'); if (cta) cta.style.visibility = (t === 'signup') ? 'hidden' : '';
+    const target = h && byId(h);
+    if (target && t === 'intro') setTimeout(() => target.scrollIntoView(), 0);
+    else if (target && map[h] === 'signup' && h !== 'signup') setTimeout(() => target.scrollIntoView(), 0);
+    else window.scrollTo(0, 0);
+  }
+  function route(){ const h = decodeURIComponent(location.hash.slice(1)); show(map[h] || 'intro', h); }
+  document.querySelectorAll('#tabs button').forEach(b => b.addEventListener('click', () => {
+    history.replaceState(null, '', b.dataset.t === 'intro' ? location.pathname + location.search : '#' + b.dataset.t);
+    route();
+  }));
+  window.addEventListener('hashchange', route);
+  route();
+})();
+</script>
+</body>
+</html>
