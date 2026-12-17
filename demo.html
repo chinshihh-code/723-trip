@@ -289,11 +289,11 @@ footer a{color:#ffe2b8}
             <div class="room-pick" id="room-pick"></div>
           </div>
           <div>
-            <label for="adults">大人人數 <small>（12 歲以上，含班上同學）</small></label>
+            <label for="adults">國中以上人數 <small>（含班上同學）</small></label>
             <select id="adults"></select>
           </div>
           <div>
-            <label for="kids">小孩人數 <small>（11 歲以下）</small></label>
+            <label for="kids">國小以下人數 <small>（含學齡前）</small></label>
             <select id="kids"></select>
           </div>
           <div class="full">
@@ -627,7 +627,7 @@ function renderList(){
     (wait ? `<div class="stat">候補 <b>${wait}</b> 戶</div>` : "");
   const wn = {};
   $("#tbody").innerHTML = bookings.map((b,i) => {
-    const r = roomOf(b.room); const ppl = b.adults ? `${b.adults}大${b.kids||0}小` : "—";
+    const r = roomOf(b.room); const ppl = b.adults ? `國中以上 ${b.adults}・國小以下 ${b.kids||0}` : "—";
     let st = b.status === "已預定" ? '<span class="st pre">已預定</span>' : b.status === "候補" ? (wn[b.room]=(wn[b.room]||0)+1, `<span class="st wait">候補 ${wn[b.room]}</span>`) : b.status === "只參加午餐" ? '<span class="st pre">只參加午餐</span>' : '<span class="st ok">已報名</span>';
     const k = String(b.seat), no = roomNos[k] || "";
     const roomCell = roomEdit ? `<input class="rno" data-room="${k}" value="${String(roomDraft[k]||"").replace(/"/g,"&quot;")}" placeholder="房號">` : (no ? `<span class="rno-v">${no.replace(/[<>&]/g,"")}</span>` : '<span class="rno-e">—</span>');
@@ -703,7 +703,7 @@ function showDeposit(){
   const a = +b.adults || 0, k = +b.kids || 0;
   const exA = Math.max(0, a - r.base), exK = Math.max(0, k - Math.max(0, r.base - a));
   const total = PRICE_FIX[b.seat] || (r.price + exA * (r.extraAdult||0) + exK * (r.extraKid||0));
-  const note = (a || k) ? `（${a}大${k}小）` : "（未含加人費用，如有加人請洽窗口）";
+  const note = (a || k) ? `（國中以上 ${a}・國小以下 ${k}）` : "（未含加人費用，如有加人請洽窗口）";
   $("#pest").innerHTML = `${r.icon} ${r.name} 房費 <b>${money(total)}</b>${note}<br>📌 訂金 30%：<b>${money(Math.round(total*0.3))}</b>，請於 11/27（五）前匯給班遊窗口`;
 }
 $("#pseat").addEventListener("change", showDeposit);
